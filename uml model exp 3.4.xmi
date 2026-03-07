@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-03-05T10:47:00" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="JXlS0w7MlDQq" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="hEcLNEdF38xK" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="CKEVuGWjeXO1" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="7AFAWy17cJRp" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="xFAFrfORRPYt" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="PKhJ1Tdt8dDH" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="vUGzPvm0oDqJ" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="MONTaF54jtYP" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="HQQ2mp7wwSFQ" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="DFDgC3VbHm7v" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="kf5xHqzqVfzl" name="string"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="7PN3MFUtJdAG" name="students"/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Z3VeYxZ6pbYR" name="reg website"/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="mAapD9aTxZL3" name="university database"/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="0" showpackage="1" showpubliconly="0" showstereotype="1" name="class diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="0" canvaswidth="0" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="FG3D1ulpomhS" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets/>
+        <messages/>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="long verification" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="567" canvaswidth="998" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" autoincrementsequence="0" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="FiGvpmtlDOWj" documentation="" showscope="1" snapgrid="0" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-791" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="TXaZ9gWiph4c" width="67" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="7PN3MFUtJdAG" height="25" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-527" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="KCx1usN3GJa4" width="83" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="Z3VeYxZ6pbYR" height="25" drawasactor="0"/>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-273" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="zwPpKCZvxwAY" width="125" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="mAapD9aTxZL3" height="25" drawasactor="0"/>
+        </widgets>
+        <messages>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="gXeYmqTD36CH" operation="long website" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-757" showstereotype="1" y="131" widgetaid="TXaZ9gWiph4c" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="awSNeFsGESFL" width="280" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="t0DniAQnkUGF" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-568" showstereotype="1" y="112" text="long website" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="Ol7J2c8CiZXL" pretext="" role="704" width="78" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="gXeYmqTD36CH" height="19"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="T6r7O0oh98Vu" operation="long verifivation" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-487" showstereotype="1" y="175" widgetaid="KCx1usN3GJa4" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="MBMT5rIUac9Z" width="50" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="nMge5AGWzzrO" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-482" showstereotype="1" y="158" text="long verifivation" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="92cczQ5bqynR" pretext="" role="705" width="85" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="T6r7O0oh98Vu" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="TXaZ9gWiph4c" textid="RunYO0SsFieO" operation="display registation details and form" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-765" showstereotype="1" y="210" widgetaid="KCx1usN3GJa4" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="pfWpGWj5Rtw0" width="280" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="BsUu8jxtgC7o" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-665" showstereotype="1" y="193" text="display registation details and form" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="RU5h9FHxXWta" pretext="" role="704" width="175" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="RunYO0SsFieO" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="7asW9E46iFFw" operation="paying free" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-757" showstereotype="1" y="245" widgetaid="TXaZ9gWiph4c" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="Ksl5ULxqvfnE" width="280" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="yA9adfmvIX1a" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-553" showstereotype="1" y="228" text="paying free" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="CG8z3ty2eqvV" pretext="" role="704" width="63" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="7asW9E46iFFw" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="Y3en453vtY6p" operation="fill registration from" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-757" showstereotype="1" y="282" widgetaid="TXaZ9gWiph4c" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="EbYTUpD5I4Qr" width="280" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="MIIzBk2p5f8G" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-591" showstereotype="1" y="265" text="fill registration from" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="XWdd3syu8hnV" pretext="" role="704" width="101" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Y3en453vtY6p" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="G7zPz5C0YHZF" operation="regitration parameters" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-493" showstereotype="1" y="314" widgetaid="zwPpKCZvxwAY" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="TLKjeXeqK7IX" width="283" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="6RQnQAcQajkU" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-331" showstereotype="1" y="297" text="regitration parameters" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="FFf4sCLc0Aou" pretext="" role="704" width="116" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="G7zPz5C0YHZF" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="KCx1usN3GJa4" textid="Av5CpKVWCTWb" operation="from verification" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-487" showstereotype="1" y="350" widgetaid="KCx1usN3GJa4" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="xWGb5SMoRhjm" width="50" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="p7Orca7aUX87" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-482" showstereotype="1" y="333" text="from verification" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="7zVdnbZ0Fl3A" pretext="" role="705" width="86" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="Av5CpKVWCTWb" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="zwPpKCZvxwAY" textid="5jQhQTiC9DC3" operation="storing from to database" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-485" showstereotype="1" y="373" widgetaid="KCx1usN3GJa4" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="SfjRPmps40pC" width="283" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="pXfZMjwPP6Bu" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-342" showstereotype="1" y="356" text="storing from to database" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="LtqsF8GsVBWy" pretext="" role="704" width="127" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="5jQhQTiC9DC3" height="17"/>
+         </messagewidget>
+         <messagewidget linecolor="#ff0000" usesdiagramfillcolor="1" widgetbid="TXaZ9gWiph4c" textid="BbT0Sw1cw7tA" operation="registration acknowledgement and details" linewidth="0" seqnum="" textcolor="none" usesdiagramusefillcolor="1" x="-765" showstereotype="1" y="412" widgetaid="zwPpKCZvxwAY" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="7af3ss7iEsTp" width="555" isinstance="0" usefillcolor="1" fillcolor="none" xmi.id="ivnpT3kZbHS9" height="20" sequencemessagetype="1000">
+          <floatingtext linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="none" usesdiagramusefillcolor="1" x="-422" showstereotype="1" y="395" text="registration acknowledgement and details" font="MS Shell Dlg 2,8.25,-1,5,50,0,0,0,0,0" localid="3zaUpf879805" pretext="" role="704" width="207" isinstance="0" posttext="" usefillcolor="1" fillcolor="none" xmi.id="BbT0Sw1cw7tA" height="17"/>
+         </messagewidget>
+        </messages>
+        <associations/>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use Case View" name="Use Case View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity Relationship Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="FiGvpmtlDOWj" uniqueid="BbT0Sw1cw7tA" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component View"/>
+    <listitem open="1" type="827" id="Deployment View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="0" type="807" id="FG3D1ulpomhS" label="class diagram"/>
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="1" type="829" id="CKEVuGWjeXO1"/>
+      <listitem open="1" type="829" id="hEcLNEdF38xK"/>
+      <listitem open="1" type="829" id="xFAFrfORRPYt"/>
+      <listitem open="1" type="829" id="7AFAWy17cJRp"/>
+      <listitem open="1" type="829" id="JXlS0w7MlDQq"/>
+      <listitem open="1" type="829" id="vUGzPvm0oDqJ"/>
+      <listitem open="1" type="829" id="PKhJ1Tdt8dDH"/>
+      <listitem open="1" type="829" id="kf5xHqzqVfzl"/>
+      <listitem open="1" type="829" id="MONTaF54jtYP"/>
+      <listitem open="1" type="829" id="DFDgC3VbHm7v"/>
+      <listitem open="1" type="829" id="HQQ2mp7wwSFQ"/>
+     </listitem>
+     <listitem open="0" type="810" id="FiGvpmtlDOWj" label="long verification"/>
+     <listitem open="1" type="813" id="Z3VeYxZ6pbYR"/>
+     <listitem open="1" type="813" id="7PN3MFUtJdAG"/>
+     <listitem open="1" type="813" id="mAapD9aTxZL3"/>
+    </listitem>
+    <listitem open="1" type="802" id="Use Case View"/>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>

@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XMI verified="false" xmi.version="1.2" timestamp="2026-03-04T14:22:51" xmlns:UML="http://schema.omg.org/spec/UML/1.3">
+ <XMI.header>
+  <XMI.documentation>
+   <XMI.exporter>umbrello uml modeller http://umbrello.kde.org</XMI.exporter>
+   <XMI.exporterVersion>1.6.10</XMI.exporterVersion>
+   <XMI.exporterEncoding>UnicodeUTF8</XMI.exporterEncoding>
+  </XMI.documentation>
+  <XMI.metamodel xmi.version="1.3" href="UML.xml" xmi.name="UML"/>
+ </XMI.header>
+ <XMI.content>
+  <UML:Model isSpecification="false" isAbstract="false" isLeaf="false" xmi.id="m1" isRoot="false" name="UML Model">
+   <UML:Namespace.ownedElement>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="folder" name="folder"/>
+    <UML:Stereotype visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="datatype" name="datatype"/>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Logical View" name="Logical View">
+     <UML:Namespace.ownedElement>
+      <UML:Package stereotype="folder" visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Datatypes" name="Datatypes">
+       <UML:Namespace.ownedElement>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="nqfSBezRCgUb" name="int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Jkb9EJkrBGgj" name="char"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="1BHNSx7RmQ68" name="bool"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="62iNiJZgqCmH" name="float"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Z5oB4zGf9ssB" name="double"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="01GG3if5Oa58" name="short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="74CAc2OAQ4Gw" name="long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="VpdTQg7Uibyr" name="unsigned int"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="sStN6WWXKJQ6" name="unsigned short"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="AIzVRaGfb8Jy" name="unsigned long"/>
+        <UML:DataType stereotype="datatype" visibility="public" isSpecification="false" namespace="Datatypes" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="IHc6MzZUmoQj" name="string"/>
+       </UML:Namespace.ownedElement>
+      </UML:Package>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="3tmvHkS3Fplk" name="Passport Management System">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="WvGsDmZuNgcx" name="Verify details"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="SefR0ecegaq2" name="Store Proof"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="aHGxSlZ2dNlf" name="Issue of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="O1HQLXHi7YQ9" name="Verification of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="WDa7dx6skIAz" name="Cancellation of passport"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="xYpy3HPwLodE" name="Enquiry Officer">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="ytuVih5rMIp7" name="Verification of details"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ATEUSjiIgecd" name="Issue of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pLPGmqi7FFS7" name="Renewal of passport"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="skdZTIlz2n7k" name="Applicant">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="3nlApc5ygAJ8" name="Applicant name"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="I4zsOYVSAcLA" name="Applicant details"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="8l2f6dX5BJu3" name="Apply passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="sBqOUdzFqKIY" name="Submission of proof"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Logical View" supplier="3tmvHkS3Fplk" xmi.id="kR10VKOx6n7u" client="xYpy3HPwLodE" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Logical View" supplier="3tmvHkS3Fplk" xmi.id="wLVrhWFuXKJo" client="skdZTIlz2n7k" name=""/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="sCBUfAOr355J" name="Applicant details"/>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="BZ5H1jeOAr3r" name="passport management system">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="yUKyq5Sb3C3p" name="verify details"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="fEz4jOvVS4ZS" name="store proof"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="qL9KnCRYw54G" name="issue of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Vdc7C2iUsXjS" name="verification of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="LlGPX25UGJwL" name="cancellation of passport"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="zQHRU6aD7eyq" name="enquiry officer">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="vXExtixGg9ZA" name="verification of details"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Y9XzpDWnaHb5" name="issue of passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="ql5ZkHVjKfGb" name="renewal of passport"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Class visibility="public" isSpecification="false" namespace="Logical View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="CRXaSwdZPaiF" name="applicant">
+       <UML:Classifier.feature>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="jrpzrjL7RmmB" name="applicant name"/>
+        <UML:Attribute visibility="private" isSpecification="false" xmi.id="9STw2gGwu9Nb" name="applicant details"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="9XhKIdDyRyJf" name="apply passport"/>
+        <UML:Operation visibility="public" isSpecification="false" isQuery="false" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="c3Qwcss3wYJ8" name="submission of proof"/>
+       </UML:Classifier.feature>
+      </UML:Class>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Logical View" supplier="BZ5H1jeOAr3r" xmi.id="ylsNUfhVEAau" client="zQHRU6aD7eyq" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Logical View" supplier="BZ5H1jeOAr3r" xmi.id="Uf62MGSLfUZE" client="CRXaSwdZPaiF" name=""/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="0" showpackage="1" showpubliconly="0" showstereotype="1" name="class diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="0" canvaswidth="0" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="JHmOLHf4eFbt" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets/>
+        <messages/>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="class diagram_1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="292" canvaswidth="656" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="6fP786ABUP0b" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="-66" showattsigs="601" showstereotype="1" y="-105" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="9DCK9muKIXw2" width="185" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="3tmvHkS3Fplk" showscope="1" height="90" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="-268" showattsigs="601" showstereotype="1" y="112" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="wGM8TS5VZcpd" width="142" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="xYpy3HPwLodE" showscope="1" height="60" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="249" showattsigs="601" showstereotype="1" y="112" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="bl3ysEt87Rcn" width="139" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="skdZTIlz2n7k" showscope="1" height="75" showopsigs="601"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="xYpy3HPwLodE" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="kR10VKOx6n7u" widgetbid="3tmvHkS3Fplk" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="-126" starty="112"/>
+           <endpoint endx="-66" endy="-15"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="skdZTIlz2n7k" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="wLVrhWFuXKJo" widgetbid="3tmvHkS3Fplk" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="249" starty="112"/>
+           <endpoint endx="119" endy="-15"/>
+          </linepath>
+         </assocwidget>
+        </associations>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="sequence diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="330" canvaswidth="108" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" autoincrementsequence="0" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="ErSApdVe1EiA" documentation="" showscope="1" snapgrid="0" showatts="1" type="3">
+        <widgets>
+         <objectwidget linecolor="#ff0000" usesdiagramfillcolor="1" linewidth="0" textcolor="#000000" usesdiagramusefillcolor="1" x="-279" decon="0" showstereotype="1" y="80" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="rhyXgOP0qdb0" width="108" isinstance="0" multipleinstance="0" usefillcolor="1" fillcolor="none" xmi.id="sCBUfAOr355J" height="25" drawasactor="0"/>
+        </widgets>
+        <messages/>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="1" showpackage="1" showpubliconly="0" showstereotype="1" name="class diagram_2" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="240" canvaswidth="611" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="STGKKwpQo1it" documentation="" showscope="1" snapgrid="0" showatts="1" type="1">
+        <widgets>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="-113" showattsigs="601" showstereotype="1" y="-151" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="kB7G0wQmC9bo" width="184" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="BZ5H1jeOAr3r" showscope="1" height="90" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="-296" showattsigs="601" showstereotype="1" y="7" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="snzh36cpjWxG" width="137" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="zQHRU6aD7eyq" showscope="1" height="60" showopsigs="601"/>
+         <classwidget linecolor="#ff0000" usesdiagramfillcolor="0" linewidth="0" showoperations="1" textcolor="#000000" usesdiagramusefillcolor="0" showpubliconly="0" showpackage="1" x="177" showattsigs="601" showstereotype="1" y="-15" showattributes="1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" localid="Iom41VfENLVh" width="138" isinstance="0" usefillcolor="1" fillcolor="#ffff00" xmi.id="CRXaSwdZPaiF" showscope="1" height="75" showopsigs="601"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="zQHRU6aD7eyq" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="ylsNUfhVEAau" widgetbid="BZ5H1jeOAr3r" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="-159" starty="7"/>
+           <endpoint endx="-113" endy="-61"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="86" widgetaid="CRXaSwdZPaiF" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="Uf62MGSLfUZE" widgetbid="BZ5H1jeOAr3r" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="177" starty="-15"/>
+           <endpoint endx="71" endy="-61"/>
+          </linepath>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Use Case View" name="Use Case View">
+     <UML:Namespace.ownedElement>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="vTOT9o5AExYk" name="Applicant"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="pE7d6Jx63IzU" name="Applicant detail"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="sxASn68ugoss" name="Applicant Proof"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="gOEdml7EK18w" name="Verification of Proof"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="QiVQjtHrtO0k" name="Issue of Passport"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="BTmpwKMrnAZD" name="Cancellation of Passport"/>
+      <UML:UseCase visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="PTAciOfM0GWu" name="Passport Management System"/>
+      <UML:Actor visibility="public" isSpecification="false" namespace="Use Case View" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="dhh4wj9o086R" name="Enquiry Officer"/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="pE7d6Jx63IzU" xmi.id="MsEIg8rNj9yT" client="vTOT9o5AExYk" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="sxASn68ugoss" xmi.id="5xZBRcFGrT3E" client="vTOT9o5AExYk" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="PTAciOfM0GWu" xmi.id="jvNbt6Epl5Gd" client="dhh4wj9o086R" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="gOEdml7EK18w" xmi.id="0ElH7MKcC3UO" client="dhh4wj9o086R" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="QiVQjtHrtO0k" xmi.id="9bNt1DL6PWPM" client="dhh4wj9o086R" name=""/>
+      <UML:Dependency visibility="public" isSpecification="false" namespace="Use Case View" supplier="BTmpwKMrnAZD" xmi.id="eyD8faI2tujj" client="dhh4wj9o086R" name=""/>
+     </UML:Namespace.ownedElement>
+     <XMI.extension xmi.extender="umbrello">
+      <diagrams>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="0" showpackage="1" showpubliconly="0" showstereotype="1" name="use case diagram" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="0" canvaswidth="0" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="pdEGPp3FXyf3" documentation="" showscope="1" snapgrid="0" showatts="1" type="2">
+        <widgets/>
+        <messages/>
+        <associations/>
+       </diagram>
+       <diagram showopsig="1" linecolor="#ff0000" snapx="25" showattribassocs="1" snapy="25" linewidth="0" showattsig="1" textcolor="#000000" isopen="0" showpackage="1" showpubliconly="0" showstereotype="1" name="use case diagram_1" font="Sans Serif,9,-1,0,50,0,0,0,0,0" canvasheight="444" canvaswidth="622" localid="-1" snapcsgrid="0" showgrid="0" showops="1" griddotcolor="#d3d3d3" backgroundcolor="#ffffff" usefillcolor="1" fillcolor="#ffff00" zoom="100" xmi.id="bwhRD3CW3Nch" documentation="" showscope="1" snapgrid="0" showatts="1" type="2">
+        <widgets>
+         <actorwidget width="60" showstereotype="1" x="-380" usesdiagramusefillcolor="0" y="-58" usesdiagramfillcolor="0" isinstance="0" localid="bm5IWgehNkBe" fillcolor="#ffff00" height="60" linecolor="#ff0000" xmi.id="vTOT9o5AExYk" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="98" showstereotype="1" x="-210" usesdiagramusefillcolor="0" y="-199" usesdiagramfillcolor="0" isinstance="0" localid="20nmVeEWIBUV" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="pE7d6Jx63IzU" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="97" showstereotype="1" x="-192" usesdiagramusefillcolor="0" y="-99" usesdiagramfillcolor="0" isinstance="0" localid="89Pq1lf8GIXm" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="sxASn68ugoss" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="123" showstereotype="1" x="-188" usesdiagramusefillcolor="0" y="0" usesdiagramfillcolor="0" isinstance="0" localid="0jsovTBqB94K" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="gOEdml7EK18w" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="110" showstereotype="1" x="-167" usesdiagramusefillcolor="0" y="98" usesdiagramfillcolor="0" isinstance="0" localid="fP0cGa4bnJZ4" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="QiVQjtHrtO0k" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="149" showstereotype="1" x="-174" usesdiagramusefillcolor="0" y="195" usesdiagramfillcolor="0" isinstance="0" localid="BwqggTbKjpxl" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="BTmpwKMrnAZD" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <usecasewidget width="185" showstereotype="1" x="57" usesdiagramusefillcolor="0" y="-73" usesdiagramfillcolor="0" isinstance="0" localid="meVsdnZ2UNsx" fillcolor="#ffff00" height="50" linecolor="#ff0000" xmi.id="PTAciOfM0GWu" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+         <actorwidget width="89" showstereotype="1" x="117" usesdiagramusefillcolor="0" y="76" usesdiagramfillcolor="0" isinstance="0" localid="UuTNRPrPmTai" fillcolor="#ffff00" height="89" linecolor="#ff0000" xmi.id="dhh4wj9o086R" textcolor="#000000" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0"/>
+        </widgets>
+        <messages/>
+        <associations>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="vTOT9o5AExYk" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="MsEIg8rNj9yT" widgetbid="pE7d6Jx63IzU" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="-320" starty="-58"/>
+           <endpoint endx="-210" endy="-149"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="vTOT9o5AExYk" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="5xZBRcFGrT3E" widgetbid="sxASn68ugoss" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="-320" starty="-49"/>
+           <endpoint endx="-192" endy="-49"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="dhh4wj9o086R" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="jvNbt6Epl5Gd" widgetbid="PTAciOfM0GWu" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="149.5" starty="76"/>
+           <endpoint endx="149.5" endy="-23"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="dhh4wj9o086R" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="0ElH7MKcC3UO" widgetbid="gOEdml7EK18w" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="117" starty="76"/>
+           <endpoint endx="-65" endy="50"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="dhh4wj9o086R" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="9bNt1DL6PWPM" widgetbid="QiVQjtHrtO0k" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="117" starty="123"/>
+           <endpoint endx="-57" endy="123"/>
+          </linepath>
+         </assocwidget>
+         <assocwidget indexa="1" indexb="1" usesdiagramusefillcolor="0" widgetaid="dhh4wj9o086R" usesdiagramfillcolor="0" fillcolor="#ffff00" linecolor="#ff0000" seqnum="" totalcounta="2" xmi.id="eyD8faI2tujj" widgetbid="BTmpwKMrnAZD" totalcountb="2" type="502" textcolor="none" usefillcolor="1" linewidth="0" font="Sans Serif,9,-1,0,50,0,0,0,0,0">
+          <linepath layout="Polyline">
+           <startpoint startx="117" starty="165"/>
+           <endpoint endx="-25" endy="195"/>
+          </linepath>
+         </assocwidget>
+        </associations>
+       </diagram>
+      </diagrams>
+     </XMI.extension>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Component View" name="Component View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Deployment View" name="Deployment View">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+    <UML:Model visibility="public" isSpecification="false" namespace="m1" isAbstract="false" isLeaf="false" isRoot="false" xmi.id="Entity Relationship Model" name="Entity Relationship Model">
+     <UML:Namespace.ownedElement/>
+    </UML:Model>
+   </UML:Namespace.ownedElement>
+  </UML:Model>
+ </XMI.content>
+ <XMI.extensions xmi.extender="umbrello">
+  <docsettings viewid="STGKKwpQo1it" uniqueid="csG0cXPeB2xP" documentation=""/>
+  <listview>
+   <listitem open="1" type="800" id="Views">
+    <listitem open="1" type="821" id="Component View"/>
+    <listitem open="1" type="827" id="Deployment View"/>
+    <listitem open="1" type="836" id="Entity Relationship Model"/>
+    <listitem open="1" type="801" id="Logical View">
+     <listitem open="1" type="813" id="CRXaSwdZPaiF">
+      <listitem open="0" type="814" id="9STw2gGwu9Nb"/>
+      <listitem open="0" type="814" id="jrpzrjL7RmmB"/>
+      <listitem open="0" type="815" id="9XhKIdDyRyJf"/>
+      <listitem open="0" type="815" id="c3Qwcss3wYJ8"/>
+     </listitem>
+     <listitem open="1" type="813" id="skdZTIlz2n7k">
+      <listitem open="0" type="814" id="I4zsOYVSAcLA"/>
+      <listitem open="0" type="814" id="3nlApc5ygAJ8"/>
+      <listitem open="0" type="815" id="8l2f6dX5BJu3"/>
+      <listitem open="0" type="815" id="sBqOUdzFqKIY"/>
+     </listitem>
+     <listitem open="1" type="813" id="sCBUfAOr355J"/>
+     <listitem open="0" type="807" id="JHmOLHf4eFbt" label="class diagram"/>
+     <listitem open="0" type="807" id="6fP786ABUP0b" label="class diagram_1"/>
+     <listitem open="0" type="807" id="STGKKwpQo1it" label="class diagram_2"/>
+     <listitem open="0" type="830" id="Datatypes">
+      <listitem open="1" type="829" id="1BHNSx7RmQ68"/>
+      <listitem open="1" type="829" id="Jkb9EJkrBGgj"/>
+      <listitem open="1" type="829" id="Z5oB4zGf9ssB"/>
+      <listitem open="1" type="829" id="62iNiJZgqCmH"/>
+      <listitem open="1" type="829" id="nqfSBezRCgUb"/>
+      <listitem open="1" type="829" id="74CAc2OAQ4Gw"/>
+      <listitem open="1" type="829" id="01GG3if5Oa58"/>
+      <listitem open="1" type="829" id="IHc6MzZUmoQj"/>
+      <listitem open="1" type="829" id="VpdTQg7Uibyr"/>
+      <listitem open="1" type="829" id="AIzVRaGfb8Jy"/>
+      <listitem open="1" type="829" id="sStN6WWXKJQ6"/>
+     </listitem>
+     <listitem open="1" type="813" id="zQHRU6aD7eyq">
+      <listitem open="0" type="815" id="Y9XzpDWnaHb5"/>
+      <listitem open="0" type="815" id="ql5ZkHVjKfGb"/>
+      <listitem open="0" type="814" id="vXExtixGg9ZA"/>
+     </listitem>
+     <listitem open="1" type="813" id="xYpy3HPwLodE">
+      <listitem open="0" type="815" id="ATEUSjiIgecd"/>
+      <listitem open="0" type="815" id="pLPGmqi7FFS7"/>
+      <listitem open="0" type="814" id="ytuVih5rMIp7"/>
+     </listitem>
+     <listitem open="1" type="813" id="BZ5H1jeOAr3r">
+      <listitem open="0" type="815" id="LlGPX25UGJwL"/>
+      <listitem open="0" type="815" id="qL9KnCRYw54G"/>
+      <listitem open="0" type="814" id="fEz4jOvVS4ZS"/>
+      <listitem open="0" type="815" id="Vdc7C2iUsXjS"/>
+      <listitem open="0" type="814" id="yUKyq5Sb3C3p"/>
+     </listitem>
+     <listitem open="1" type="813" id="3tmvHkS3Fplk">
+      <listitem open="0" type="815" id="WDa7dx6skIAz"/>
+      <listitem open="0" type="815" id="aHGxSlZ2dNlf"/>
+      <listitem open="0" type="814" id="SefR0ecegaq2"/>
+      <listitem open="0" type="815" id="O1HQLXHi7YQ9"/>
+      <listitem open="0" type="814" id="WvGsDmZuNgcx"/>
+     </listitem>
+     <listitem open="0" type="810" id="ErSApdVe1EiA" label="sequence diagram"/>
+    </listitem>
+    <listitem open="1" type="802" id="Use Case View">
+     <listitem open="1" type="811" id="vTOT9o5AExYk"/>
+     <listitem open="1" type="812" id="pE7d6Jx63IzU"/>
+     <listitem open="1" type="812" id="sxASn68ugoss"/>
+     <listitem open="1" type="812" id="BTmpwKMrnAZD"/>
+     <listitem open="1" type="811" id="dhh4wj9o086R"/>
+     <listitem open="1" type="812" id="QiVQjtHrtO0k"/>
+     <listitem open="1" type="812" id="PTAciOfM0GWu"/>
+     <listitem open="0" type="805" id="pdEGPp3FXyf3" label="use case diagram"/>
+     <listitem open="0" type="805" id="bwhRD3CW3Nch" label="use case diagram_1"/>
+     <listitem open="1" type="812" id="gOEdml7EK18w"/>
+    </listitem>
+   </listitem>
+  </listview>
+  <codegeneration>
+   <codegenerator language="C++"/>
+  </codegeneration>
+ </XMI.extensions>
+</XMI>
